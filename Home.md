@@ -18,9 +18,9 @@ Angular CLI: With Schematics and web pack, the CLI is a tool that is a must to u
 
 Understanding Deployment: There are two ways an Angular Application gets deployed:
 
-                Dev: All Typescript is compiled to JavaScript and Maps are created for debugging; these files are not ones we would want to deploy to QA/PROD as they are not optimized, they are configured for a smooth development/debugging experience.
+Dev: All Typescript is compiled to JavaScript and Maps are created for debugging; these files are not ones we would want to deploy to QA/PROD as they are not optimized, they are configured for a smooth development/debugging experience.
 
-                Prod: Using the CLI to build a Prod release of the script will optimize the scripts and files, and it these that we will need to make sure get deployed and are configured for the host environments. (https://angular.io/guide/deployment)
+Prod: Using the CLI to build a Prod release of the script will optimize the scripts and files, and it these that we will need to make sure get deployed and are configured for the host environments. (https://angular.io/guide/deployment)
 
  
 
